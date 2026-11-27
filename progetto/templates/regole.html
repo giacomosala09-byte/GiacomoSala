@@ -1,8 +1,8 @@
 <html >
 <head>
     <title>Regole - Higher or Lower</title>
-    <link rel="icon" type="image/jpg" href="Logo.jpg">
-    <link rel="stylesheet" href="Stile.css">
+    <link rel="icon" type="image/jpg" href="{{ url_for('static' , filename='Logo.jpg') }}">
+    <link rel="stylesheet" href="{{ url_for('static' , filename='Stile.css') }}">
 </head>
 <body>
     <div class="menu">
@@ -24,8 +24,8 @@
             Cerca di ottenere il punteggio più alto possibile!
         </p>
         <div class="links">
-            <a href="gioco.html">GIOCA</a>
-            <a href="index.html">TORNA AL MENU</a>
+            <a href="{{url_for('gioco')}}">GIOCA</a>
+            <a href="{{url_for('')}}">TORNA AL MENU</a>
         </div>
     </div>
 </body>

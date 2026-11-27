@@ -1,0 +1,19 @@
+<html>
+<head>
+    <title>Higher or Lower</title>
+    <link rel="icon" type="image/jpg"  href="{{ url_for('static' , filename='Logo.jpg') }}">
+    <link rel="stylesheet" href="{{ url_for('static' , filename='Stile.css')}}">
+</head>
+<body>
+    <div class="menu">
+        <h1>HIGHER OR LOWER</h1>
+        <p>
+            Indovina quale canzone ha il maggior numero di ascolti!
+        </p>
+        <div class="links">
+            <a href="{{url_for('gioco')}}">GIOCA</a>
+            <a href="{{url_for('regole')}}">REGOLE DEL GIOCO</a>
+        </div>
+    </div>
+</body>
+</html>
