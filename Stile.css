@@ -71,7 +71,11 @@ a {
     padding-bottom: 150px;
 }
 .logo {
-    width: 80px;
-    margin: 15px;
-    display: block;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 90px;
+    height: auto;
+    z-index: 1000;
+    border-radius: 12px;
 }
