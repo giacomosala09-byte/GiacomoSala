@@ -1,0 +1,26 @@
+<html>
+<head
+    <meta charset="UTF-8">
+    <title>{% block titolo %}Higher or Lower{% endblock %}</title>
+    <link rel="icon" type="image/jpg" href="{{ url_for('static', filename='Logo.jpg') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='Stile.css') }}">
+</head>
+<body>
+    <header class="navbar">
+        <img src="{{ url_for('static', filename='Logo.jpg') }}" alt="Logo" class="logo-img">
+        <nav>
+            {% for voce in pagine %}
+                <span class="voce-menu">{{ voce }}</span>
+            {% endfor %}
+        </nav>
+    </header>
+
+    <div class="menu">
+        {% block contenuto %}{% endblock %}
+    </div>
+
+    <footer class="footer">
+        <p>Higher or Lower</p>
+    </footer>
+</body>
+</html>
