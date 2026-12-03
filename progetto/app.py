@@ -10,7 +10,7 @@ def menu():
     return render_template("index.html", pagine=lista_pagine)
 @app.route("/gioco")
 def gioco():
-    return render_template("gioco.html", pagine=lista_pagine, risultato=risultato)
+    return render_template("gioco.html", pagine=lista_pagine)
 @app.route("/regole")
 def regole():
     return render_template("regole.html", pagine=lista_pagine)
