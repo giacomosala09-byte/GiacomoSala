@@ -1,38 +1,14 @@
-<html>
-<head>
-    <title>Regole - Higher or Lower</title>
-    <link rel="icon" type="image/jpg" href="{{ url_for('static', filename='Logo.jpg') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='Stile.css') }}">
-</head>
-<body>
-    <img src="{{ url_for('static', filename='Logo.jpg') }}" alt="Logo" class="logo">
-    <div class="menu">
-        <h1>HIGHER OR LOWER</h1>
-        <h2>REGOLE DEL GIOCO</h2>
-        <p>
-            Benvenuto a Higher or Lower!<br>
-            Il tuo obiettivo è indovinare quale canzone ha il maggior numero di ascolti.
-        </p>
-        <h3>COME SI GIOCA?</h3>
-        <ol>
-            <li>Ci sono sullo schermo due canzoni.</li>
-            <li>Dovrai scegliere quella che secondo te ha più ascolti.</li>
-            <li>Se la risposta è corretta, guadagni un punto e puoi continuare a giocare.</li>
-            <li>Se la risposta è sbagliata, la partita termina.</li>
-        </ol>
-        <h3>OBIETTIVO</h3>
-        <p>
-            Cerca di ottenere il punteggio più alto possibile!
-        </p>
-        <div class="links">
-<<<<<<< HEAD
-            <a href="{{url_for('gioco')}}">GIOCA</a>
-            <a href="{{url_for('menu')}}">TORNA AL MENU</a>
-=======
-            <a href="{{ url_for('gioco') }}">GIOCA</a>
-            <a href="{{ url_for('menu') }}">TORNA AL MENU</a>
->>>>>>> 1389bb7dcba17f73f7aaa54c4ffe5260c37889fd
-        </div>
+{% extends "base.html" %}
+{% block titolo %}Regole{% endblock %}
+{% block contenuto %}
+    <h1>REGOLE</h1>
+    <ol>
+        <li>Guarda gli ascolti della prima canzone a sinistra.</li>
+        <li>Scegli se la seconda canzone a destra ha più (Higher) o meno (Lower) ascolti.</li>
+        <li>Premi Conferma per scoprire se hai indovinato.</li>
+    </ol>
+
+    <div class="links">
+        <a href="{{ url_for('menu') }}">TORNA AL MENU</a>
     </div>
-</body>
-</html
+{% endblock %}

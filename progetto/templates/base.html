@@ -1,3 +1,4 @@
+
 <html>
 <head>
     <title>{% block titolo %}Higher or Lower{% endblock %}</title>
@@ -6,9 +7,9 @@
 </head>
 <body>
     <div class="navbar">
-        <img src="{{ url_for('static', filename='Logo.jpg') }}" alt="Logo" class="logo-img">
+        <img src="{{ url_for('static', filename='Logo.jpg') }}" alt="Logo" class="logo">
         {% for voce in pagine %}
-            <span class="voce-menu">{{ voce }}</span>
+            <a href="{{ url_for(voce.route) }}" class="voce-menu">{{ voce.nome }}</a>
         {% endfor %}
     </div>
     <div class="menu">

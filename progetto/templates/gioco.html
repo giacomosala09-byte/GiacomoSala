@@ -1,31 +1,24 @@
-<html>
-<head>
-    <title>Higher or Lower</title>
-    <link rel="icon" type="image/jpg" href="{{ url_for('static', filename='Logo.jpg') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='Stile.css') }}">
-</head>
-<body>
-    <img src="{{ url_for('static', filename='Logo.jpg') }}" alt="Logo" class="logo">
-    <div class="gioco">
-        <h1>Higher or Lower</h1>
+{% extends "base.html" %}
 
-        <div class="sottotitoli">
-<<<<<<< HEAD
-        <h4>Canzone 1 </h4>
-        <h5>Canzone 2 </h5>
+{% block titolo %}Partita{% endblock %}
+
+{% block contenuto %}
+    <h1>HIGHER OR LOWER</h1>
+    <h2>LA SECONDA CANZONE HA PIÙ O MENO ASCOLTI?</h2>
+
+    {% if risultato %}
+        <p>{{ risultato }}</p>
+    {% endif %}
+
+    <form action="{{ url_for('gioco') }}" method="get">
+        <div class="canzoni">
+         <select name="scelta">
+    <option>Higher</option>
+    <option>Lower</option></select>
+        </div>
+        <button type="submit" class="bottone">CONFERMA</button>
+    </form>
     <div class="links">
-        <a href="{{url_for('gioco')}}">GIOCA</a>
-        <a href="{{url_for('menu')}}">TORNA AL MENU</a>
-=======
-            <h2>Canzone 1</h2>
-            <h2>Canzone 2</h2>
-        </div>
-
-        <div class="links">
-            <a href="{{ url_for('gioco') }}">GIOCA</a>
-            <a href="{{ url_for('menu') }}">TORNA AL MENU</a>
->>>>>>> 1389bb7dcba17f73f7aaa54c4ffe5260c37889fd
-        </div>
+        <a href="{{ url_for('menu') }}">TORNA AL MENU</a>
     </div>
-</body>
-</html>
+{% endblock %}
