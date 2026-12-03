@@ -1,15 +1,8 @@
 {% extends "base.html" %}
-
 {% block titolo %}Partita{% endblock %}
-
 {% block contenuto %}
     <h1>HIGHER OR LOWER</h1>
     <h2>LA SECONDA CANZONE HA PIÙ O MENO ASCOLTI?</h2>
-
-    {% if risultato %}
-        <p>{{ risultato }}</p>
-    {% endif %}
-
     <form action="{{ url_for('gioco') }}" method="get">
         <div class="canzoni">
          <select name="scelta">
