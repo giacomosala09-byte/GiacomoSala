@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block titolo %}Suggerisci una canzone{% endblock %}
+{% block contenuto %}
+    <h1>SUGGERISCI UNA CANZONE</h1>
+    <h2>Proponi un brano da aggiungere al gioco</h2>
+    <form action="{{ url_for('suggerisci') }}" method="get">
+        <div class="canzoni">
+            <div class="scheda">
+                <p>Titolo canzone:</p>
+                <input type="text" name="titolo">
+                <p>Artista:</p>
+                <input type="text" name="artista">
+            </div>
+        </div>
+        <button type="submit" class="bottone">INVIA</button>
+    </form>
+    {% if titolo and artista %}
+        <p>Grazie! Hai suggerito "{{ titolo }}" di {{ artista }}.</p>
+    {% endif %}
+    <div class="links">
+        <a href="{{ url_for('menu') }}">TORNA AL MENU</a>
+    </div>
+{% endblock %}
