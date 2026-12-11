@@ -6,12 +6,19 @@
     <form action="{{ url_for('gioco') }}" method="get">
         <div class="canzoni">
             <div class="scheda">
+                <h3>{{canzone1.titolo}}</h3>
+                <p>{{canzone1.artista}}</p>
+                <p>{{canzone1}}ascolti</p>
                 <p>Canzone 1</p>
             </div>
-            <div class="scheda">
-            <select name="scelta">
-                <option>Higher</option>
-                <option>Lower</option></select>
+       <div class="scheda">
+                <h3>{{ c2.titolo }}</h3>
+                <p>{{ c2.artista }}</p>
+                <p>? ascolti</p>
+                <select name="scelta">
+                    <option>Higher</option>
+                    <option>Lower</option>
+                </select>
             </div>
         </div>
         <button type="submit" class="bottone">CONFERMA</button>
