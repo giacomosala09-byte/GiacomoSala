@@ -5,9 +5,14 @@
     <h2>LA SECONDA CANZONE HA PIÙ O MENO ASCOLTI?</h2>
     <form action="{{ url_for('gioco') }}" method="get">
         <div class="canzoni">
-         <select name="scelta">
-    <option>Higher</option>
-    <option>Lower</option></select>
+            <div class="scheda">
+                <p>Canzone 1</p>
+            </div>
+            <div class="scheda">
+            <select name="scelta">
+                <option>Higher</option>
+                <option>Lower</option></select>
+            </div>
         </div>
         <button type="submit" class="bottone">CONFERMA</button>
     </form>
